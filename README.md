@@ -1,2 +1,2 @@
 # Multiple-Inheritance
-Example based on inheritance
+Example based on inheritance.
