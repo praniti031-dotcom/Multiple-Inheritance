@@ -1,0 +1,50 @@
+#include<iostream>
+using namespace std;
+class Academics{
+    public:
+    float marks;
+    public:
+    void getMarks(){
+        cout<<"Enter academic marks:";
+        cin>>marks;
+    }
+    void showMarks(){
+        cout<<"Academic Marks:"<<marks;
+    }
+};
+class Sports{
+    public:
+    float sportsscore;
+    public:
+    void getsportsscore(){
+        cout<<"Enter sports score: ";
+        cin>>sportsscore;
+    }
+    void showsportsscore(){
+        cout<<"sports score: "<<sportsscore;
+
+    }
+};
+class Result: public Academics, public Sports
+{
+    public:
+    float total;
+    public:
+    void calculate(){
+        total = marks + sportsscore;
+    }
+    void displayResult(){
+        showMarks();
+        showsportsscore();
+        cout<<"Total performance score: "<<total;
+
+    }
+};
+int main(){
+    Result r;
+    r.getMarks();
+    r.getsportsscore();
+    r.calculate();
+    r.displayResult();
+    return 0;
+}
